@@ -1,0 +1,893 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="google-site-verification" content="5aFF-7bENPd1QCF7mGSjb1ewBfsAtji3bj48_sGzurc" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Glitch AI | Intelligence Beyond Limits</title>
+<meta name="description" content="Glitch AI is an intelligent AI assistant that helps people answer questions, explore artificial intelligence, and discover smarter ways to work and create.">
+  <meta property="og:site_name" content="Glitch AI">
+  <link rel="canonical" href="https://sagar-glitch1008.github.io/-my-first-ai-project/">
+  <meta name="theme-color" content="#080d1b">
+<style>
+  /* Glitch AI Loading Animation */
+
+.glitch-loading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #1b2d46;
+  color: #71caff;
+  padding: 14px;
+  border-radius: 12px;
+  max-width: 85%;
+  margin: 12px 0;
+}
+
+.glitch-loader-logo {
+  font-size: 25px;
+  animation: glitchPulse 1s infinite;
+}
+
+.glitch-dots {
+  display: flex;
+  gap: 5px;
+}
+* { box-sizing: border-box; }
+  #chatMessages p {
+  overflow-wrap: anywhere;
+  word-wrap: break-word;
+  line-height: 1.6;
+  margin: 12px 0;
+}
+.glitch-message-appear {
+  animation: messageFadeIn 0.5s ease-out;
+}
+
+@keyframes messageFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+#chatMessages::-webkit-scrollbar {
+  width: 6px;
+}
+
+#chatMessages::-webkit-scrollbar-thumb {
+  background: #38516f;
+  border-radius: 10px;
+}
+
+#chatMessages::-webkit-scrollbar-track {
+  background: #101a2c;
+}
+
+  body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #080d1b;
+  color: white;
+  overflow-x: hidden;
+  width: 100%;
+  }
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 7%;
+  border-bottom: 1px solid #202a42;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: bold;
+  color: #65c7ff;
+}
+
+nav a {
+  color: #cbd5e1;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 14px;
+}
+
+.hero {
+  text-align: center;
+  padding: 100px 20px 85px;
+  background:
+    radial-gradient(ellipse at 50% 20%, #153c71 0%, #080d1b 65%);
+}
+
+.tag {
+  color: #72caff;
+  border: 1px solid #27618f;
+  padding: 9px 16px;
+  border-radius: 30px;
+  font-size: 13px;
+}
+
+h1 {
+  font-size: clamp(40px, 8vw, 68px);
+  margin: 30px 0 15px;
+  line-height: 1.1;
+}
+
+h1 span {
+  color: #55baff;
+}
+
+.hero p {
+  color: #a9b6cc;
+  line-height: 1.8;
+  max-width: 550px;
+  margin: 20px auto 30px;
+}
+
+.btn {
+  background: linear-gradient(90deg,#168bff,#7658ff);
+  color: white;
+  border: 0;
+  border-radius: 9px;
+  padding: 15px 27px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.section {
+  padding: 65px 7%;
+  text-align: center;
+}
+
+.section h2 {
+  font-size: 32px;
+}
+
+.section > p {
+  color: #9eacc2;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 20px;
+  margin-top: 35px;
+}
+
+.card {
+  background: #111b30;
+  border: 1px solid #263753;
+  padding: 28px;
+  border-radius: 15px;
+  text-align: left;
+}
+
+.card .symbol {
+  font-size: 30px;
+}
+
+.card h3 {
+  color: #71caff;
+}
+
+.card p {
+  color: #a9b6cc;
+  line-height: 1.7;
+}
+
+footer {
+  text-align: center;
+  padding: 28px;
+  color: #8190a8;
+  border-top: 1px solid #202a42;
+}
+
+@media (max-width: 600px) {
+  header {
+    padding: 75px 15px 15px;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .logo {
+    font-size: 21px;
+  }
+
+  nav {
+    display: flex;
+    gap: 15px;
+  }
+
+  nav a {
+    margin-left: 0;
+    font-size: 13px;
+  }
+
+  .hero {
+    padding-top: 75px;
+  }
+
+  #menuButton,
+  #themeButton {
+    top: 12px;
+  }
+}
+  /* Glitch AI Loading Animation */
+
+.glitch-loading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #1b2d46;
+  color: #71caff;
+  padding: 14px;
+  border-radius: 12px;
+  max-width: 85%;
+  margin: 12px 0;
+}
+
+.glitch-loader-logo {
+  font-size: 25px;
+  animation: glitchPulse 1s infinite;
+}
+
+.glitch-dots {
+  display: flex;
+  gap: 5px;
+}
+
+.glitch-dots span {
+  width: 8px;
+  height: 8px;
+  background: #71caff;
+  border-radius: 50%;
+  animation: glitchBounce 0.6s infinite alternate;
+}
+  .glitch-dots span:nth-child(1) {
+  animation-delay: 0s;
+}
+
+.glitch-dots span:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.glitch-dots span:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+.glitch-dots span:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.glitch-dots span:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+@keyframes glitchBounce {
+  from { transform: translateY(0); }
+  to { transform: translateY(-7px); }
+}
+
+@keyframes glitchPulse {
+  50% { opacity: 0.4; transform: scale(1.15); }
+}
+    /* Your existing CSS ends here */
+
+@media (max-width: 600px) {
+  header {
+    padding: 70px 15px 15px;
+  }
+
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .section {
+    padding: 25px 12px;
+  }
+
+  .card {
+    width: 100%;
+    max-width: 100%;
+    margin: 15px auto;
+  }
+}
+/* Your existing CSS here */
+
+/* Glitch AI Welcome Animation */
+
+.welcome-animation {
+  animation: welcomeFade 1s ease-out;
+}
+
+@keyframes welcomeFade {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.glitch-heading {
+  color: #71caff;
+  text-shadow:
+    0 0 5px #71caff,
+    0 0 15px #168cff,
+    0 0 30px #168cff;
+}
+  .glitch-chat-box {
+  border: 1px solid #168cff !important;
+  animation: chatGlow 2s ease-in-out infinite alternate;
+}
+
+@keyframes chatGlow {
+  from {
+    box-shadow: 0 0 5px #168cff;
+  }
+  to {
+    box-shadow: 0 0 22px #168cff;
+  }
+}.glitch-logo {
+  animation: logoPulse 2s ease-in-out infinite alternate;
+}
+
+@keyframes logoPulse {
+  from {
+    text-shadow: 0 0 5px #168cff;
+  }
+  to {
+    text-shadow: 0 0 20px #71caff,
+                 0 0 35px #168cff;
+  }
+}
+  
+</style>
+
+  
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/dompurify@3.2.6/dist/purify.min.js"></script>
+  
+</head>
+
+<body id="glitchBody">
+  <button onclick="toggleSidebar()" id="menuButton"
+style="position:fixed;top:15px;left:15px;z-index:1000;padding:10px 15px;background:#173d63;color:#71caff;border:1px solid #38516f;border-radius:10px;cursor:pointer;">
+☰ Menu
+  </button>
+  
+<button onclick="toggleTheme()" id="themeButton"
+style="position:fixed;top:15px;right:15px;z-index:999;padding:10px 15px;background:#173d63;color:#71caff;border:1px solid #38516f;border-radius:20px;cursor:pointer;">
+☀️ Light Mode
+</button>
+ <div id="sidebarOverlay"
+onclick="toggleSidebar()"
+style="
+display:none;
+position:fixed;
+inset:0;
+background:#0009;
+z-index:997;">
+ </div> 
+<aside id="sidebar" style="
+position:fixed;
+top:0;
+left:-280px;
+width:min(280px, 85vw);
+height:100vh;
+background:#101a2c;
+border-right:1px solid #263b59;
+padding:80px 20px 20px;
+z-index:998;
+transition:left 0.35s cubic-bezier(0.4,0,0.2,1);
+">
+<button onclick="toggleSidebar()" style="
+position:absolute;
+top:20px;
+right:15px;
+background:#173d63;
+color:#71caff;
+border:0;
+padding:8px 12px;
+border-radius:8px;
+cursor:pointer;">
+✕
+</button>
+<h2 style="color:#71caff;">✦ Glitch AI</h2>
+  <p style="color:#8296b0;font-size:12px;">
+YOUR AI WORKSPACE
+</p>
+
+<hr style="border:0;border-top:1px solid #263b59;margin:18px 0;">
+<p style="color:#8296b0;font-size:12px;margin-top:20px;">
+  CONVERSATIONS
+</p>
+<button onclick="newChat(); toggleSidebar()"width:100%;padding:12px;margin:10px 0;background:#173d63;color:white;border:0;border-radius:8px;">
++ New Chat
+</button>
+
+<button onclick="showHistory(); toggleSidebar()"width:100%;padding:12px;margin:10px 0;background:#173d63;color:white;border:0;border-radius:8px;">
+📚 Chat History
+</button>
+<hr style="border:0;border-top:1px solid #263b59;margin:20px 0;">
+<p style="color:#8296b0;font-size:12px;">
+  GLITCH AI • INTELLIGENCE BEYOND LIMITS
+</p>
+  <div style="
+position:absolute;
+bottom:20px;
+left:20px;
+right:20px;
+padding:12px;
+background:#19263a;
+border:1px solid #263b59;
+border-radius:10px;
+color:#71caff;
+font-size:13px;
+">
+✦ Glitch AI
+<p style="color:#8296b0;margin:5px 0 0;font-size:11px;">
+Intelligence Beyond Limits
+</p>
+  </div>
+</aside>
+<header>
+  <div class="logo glitch-logo">✦ GLITCH AI</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#features">Features</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <span class="tag">✦ THE FUTURE OF INTELLIGENCE</span>
+
+  <h1>Think Beyond.<br>
+  <span>Build With AI.</span></h1>
+
+  <p>
+    Welcome to Glitch AI.
+    Discover a smarter way to work, create
+    and explore the power of artificial intelligence.
+  </p>
+
+  <button class="btn" onclick="document.getElementById('chatbot').scrollIntoView({behavior:'smooth'})">
+  Explore Glitch AI →
+  </button>
+</section>
+
+<section class="section" id="features">
+  <h2>Intelligence for Everyone</h2>
+  <p>Our vision for a smarter digital world.</p>
+
+  <div class="features">
+
+    <div class="card">
+      <div class="symbol">🤖</div>
+      <h3>AI Assistant</h3>
+      <p>An intelligent assistant to help users
+      answer questions and solve problems.</p>
+    </div>
+
+    <div class="card">
+      <div class="symbol">⚡</div>
+      <h3>Smart Technology</h3>
+      <p>Build faster workflows with
+      intelligent digital tools.</p>
+    </div>
+
+    <div class="card">
+      <div class="symbol">🌍</div>
+      <h3>Global Vision</h3>
+      <p>Technology designed with a vision
+      to connect people worldwide.</p>
+    </div>
+
+  </div>
+</section>
+  
+
+<section class="section" id="chatbot">
+  <h2 class="glitch-heading">Meet Glitch AI</h2>
+  <p>Your intelligent AI companion. Ask anything.</p>
+
+  <div class="glitch-chat-box" style="max-width:700px;margin:30px auto;background:#101a2c;border:1px solid #263b59;border-radius:18px;padding:20px;box-shadow:0 10px 35px #0006;">
+
+    <div style="display:flex;align-items:center;gap:12px;border-bottom:1px solid #263b59;padding-bottom:15px;">
+      <div style="width:42px;height:42px;background:#173d63;border-radius:50%;display:grid;place-items:center;font-size:22px;">✦</div>
+      <div>
+        <h3 style="margin:0;color:#71caff;">Glitch AI Assistant</h3>
+        <small style="color:#8da9c8;">● Online and ready</small>
+      </div>
+    </div>
+    <button onclick="newChat()" style="margin-top:12px;padding:9px 15px;background:#173d63;color:#71caff;border:1px solid #38516f;border-radius:8px;cursor:pointer;">
++ New Chat
+    </button>
+    <button onclick="showHistory()" style="margin-top:12px;margin-left:8px;padding:9px 15px;background:#173d63;color:#71caff;border:1px solid #38516f;border-radius:8px;cursor:pointer;">
+📚 Chat History
+    </button>
+    
+<div id="historyPanel" style="display:none;background:#19263a;padding:12px;border-radius:10px;margin:12px 0;text-align:left;">
+  <h4 style="color:#71caff;">Previous Conversations</h4>
+  <div id="historyList"></div>
+</div>
+    
+
+    <div id="chatMessages" style="min-height:180px;max-height:60vh;overflow-y:auto;overflow-x:hidden;text-align:left;padding:15px 5px;width:100%;">
+      <p class="welcome-animation" style="background:#1b2d46;color:#dcecff;padding:14px;border-radius:12px;max-width:85%;">
+        🤖 Hello! I'm Glitch AI. How can I help you today?
+      </p>
+    </div>
+
+    <div style="display:flex;gap:8px;align-items:center;">
+      <input
+        id="userMessage"
+        type="text"
+        placeholder="Message Glitch AI..."
+        style="flex:1;min-width:0;padding:14px;background:#19263a;color:white;border:1px solid #38516f;border-radius:10px;outline:none;"
+      >
+      <button onclick="startVoiceInput()" style="padding:14px;background:#173d63;color:#71caff;border:1px solid #38516f;border-radius:10px;cursor:pointer;">
+  🎙️
+</button>
+
+<button class="btn" onclick="sendMessage()" style="padding:14px 18px;border:0;cursor:pointer;">
+  Send
+</button>
+    </div>
+
+    <p style="font-size:11px;color:#8296b0;margin-top:14px;">
+      Glitch AI can make mistakes. Verify important information.
+    </p>
+  </div>
+</section>
+  
+  
+
+<footer>
+  © 2026 Glitch AI. Built for the future.
+</footer>
+
+<script>
+
+
+let currentChat = null;
+  let lastQuestion = "";
+let typingTimer = null;
+
+let chatHistory = [];
+
+try {
+  chatHistory = JSON.parse(localStorage.getItem("glitchAIHistory") || "[]");
+} catch (error) {
+  chatHistory = [];
+}
+
+// Save conversation
+function saveCurrentChat() {
+  if (!currentChat) return;
+
+  currentChat.updatedAt = Date.now();
+
+  const index = chatHistory.findIndex(
+    chat => chat.id === currentChat.id
+  );
+
+  if (index === -1) {
+    chatHistory.unshift(currentChat);
+  } else {
+    chatHistory[index] = currentChat;
+  }
+
+  try {
+    localStorage.setItem(
+      "glitchAIHistory",
+      JSON.stringify(chatHistory)
+    );
+  } catch (error) {
+    console.log("Could not save chat history.");
+  }
+
+  renderHistory();
+}
+
+// Display messages
+
+function displayMessage(role, content) {
+  const messages = document.getElementById("chatMessages");
+  const message = document.createElement("div");
+
+  message.style.cssText =
+    "padding:13px 16px;margin:12px 0;max-width:88%;line-height:1.7;overflow-wrap:anywhere;";
+
+  if (role === "user") {
+    message.textContent = content;
+    message.style.cssText +=
+      "background:#174b72;color:white;border-radius:18px 18px 4px 18px;margin-left:auto;text-align:left;";
+  } else {
+    message.textContent = "✦ Glitch AI: " + content;
+    message.style.cssText +=
+      "background:#1b2d46;color:#dcecff;border:1px solid #304563;border-radius:18px 18px 18px 4px;margin-right:auto;";
+  }
+
+  messages.appendChild(message);
+  messages.scrollTop = messages.scrollHeight;
+}
+  // Toggle Sidebar
+function toggleSidebar() {
+  const sidebar = document.getElementById("sidebar");
+  const overlay = document.getElementById("sidebarOverlay");
+
+  if (sidebar.style.left === "0px") {
+    sidebar.style.left = "-280px";
+    overlay.style.display = "none";
+  } else {
+    sidebar.style.left = "0px";
+    overlay.style.display = "block";
+  }
+}
+// Send message
+async function sendMessage() {
+  const input = document.getElementById("userMessage");
+  const messages = document.getElementById("chatMessages");
+  const question = input.value.trim();
+  lastQuestion = question;
+
+  if (!question) return;
+
+  if (!currentChat) {
+    currentChat = {
+      id: Date.now().toString(),
+      title: question.slice(0, 40),
+      messages: [],
+      updatedAt: Date.now()
+    };
+  }
+
+  currentChat.messages.push({
+    role: "user",
+    content: question
+  });
+
+  displayMessage("user", question);
+  input.value = "";
+  saveCurrentChat();
+
+const reply = document.createElement("div");
+
+reply.className = "glitch-loading";
+
+reply.innerHTML = `
+  <div class="glitch-loader-logo">✦</div>
+
+  <div>
+    <div style="margin-bottom:8px;">
+      Glitch AI is thinking...
+    </div>
+
+    <div class="glitch-dots">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+`;
+  messages.appendChild(reply);
+  messages.scrollTop = messages.scrollHeight;
+
+  let answer;
+    
+try {
+  const response = await fetch(
+    "https://glitch-ai-api.rkalachimmad.workers.dev",
+    {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json"
+      },
+      body: JSON.stringify({ message: question })
+    }
+  );
+
+  let data = {};
+
+  try {
+    data = await response.json();
+  } catch (error) {
+    data = {};
+  }
+
+  if (!response.ok) {
+    answer = data.error ||
+      `Server error (${response.status}). Please try again.`;
+  } else if (data.reply && data.reply.trim()) {
+    answer = data.reply;
+  } else if (data.error) {
+    answer = data.error;
+  } else {
+    answer = "The AI returned an empty response. Please try again.";
+  }
+
+} catch (error) {
+  answer = "Unable to connect to Glitch AI. Check your internet connection and try again.";
+}
+    
+
+  
+reply.className = "glitch-message-appear";
+
+reply.style.cssText =
+  "display:block;padding:13px 16px;margin:12px 0;max-width:88%;width:88%;line-height:1.7;overflow-wrap:anywhere;background:#1b2d46;color:#dcecff;border:1px solid #304563;border-radius:18px 18px 18px 4px;margin-right:auto;";
+
+reply.textContent = "✦ Glitch AI: ";
+
+let words = answer.split(" ");
+let index = 0;
+
+
+const copyButton = document.createElement("button");
+
+copyButton.textContent = "📋 Copy Response";
+copyButton.disabled = true;
+
+copyButton.style.cssText =
+  "display:block;margin:8px 0 15px;padding:10px 14px;background:#173d63;color:#71caff;border:1px solid #38516f;border-radius:8px;cursor:pointer;";
+
+messages.appendChild(copyButton);
+  
+const stopButton = document.createElement("button");
+
+stopButton.textContent = "⏹ Stop Generating";
+
+stopButton.style.cssText =
+  "display:block;margin:8px 0;padding:9px 14px;background:#632b35;color:white;border:1px solid #a64b5b;border-radius:8px;cursor:pointer;";
+
+messages.appendChild(stopButton);
+
+stopButton.onclick = function() {
+  if (typingTimer !== null) {
+    clearInterval(typingTimer);
+    typingTimer = null;
+  }
+
+  stopButton.remove();
+  copyButton.disabled = false;
+};
+  
+
+copyButton.onclick = async function() {
+  try {
+    await navigator.clipboard.writeText(answer);
+    copyButton.textContent = "✅ Copied!";
+  } catch (error) {
+    copyButton.textContent = "❌ Copy failed";
+  }
+};
+
+
+const cursor = document.createElement("span");
+cursor.textContent = "▍";
+cursor.style.color = "#71caff";
+reply.appendChild(cursor);
+
+let blinkCount = 0;
+
+typingTimer = setInterval(() => {
+  if (index < words.length) {
+    cursor.before(document.createTextNode(words[index] + " "));
+    index++;
+
+    blinkCount++;
+    cursor.style.opacity =
+      Math.floor(blinkCount / 10) % 2 === 0 ? "1" : "0";
+
+    messages.scrollTop = messages.scrollHeight;
+  } else {
+    clearInterval(typingTimer);
+typingTimer = null;
+    cursor.remove();
+
+    if (typeof marked !== "undefined" &&
+        typeof DOMPurify !== "undefined") {
+      reply.innerHTML =
+        "<strong>✦ Glitch AI:</strong><br>" +
+        DOMPurify.sanitize(marked.parse(answer));
+    } else {
+      reply.textContent = "✦ Glitch AI: " + answer;
+    }
+
+    copyButton.disabled = false;
+stopButton.remove();
+
+const regenerateButton = document.createElement("button");
+regenerateButton.textContent = "🔄 Regenerate Response";
+
+regenerateButton.style.cssText =
+  "display:block;margin:8px 0 15px;padding:10px 14px;background:#173d63;color:#71caff;border:1px solid #38516f;border-radius:8px;cursor:pointer;";
+
+messages.appendChild(regenerateButton);
+    // Voice Output Controls
+
+const speakButton = document.createElement("button");
+speakButton.textContent = "🔊 Speak Answer";
+
+const pauseButton = document.createElement("button");
+pauseButton.textContent = "⏸ Pause";
+
+const resumeButton = document.createElement("button");
+resumeButton.textContent = "▶ Resume";
+
+const stopSpeakingButton = document.createElement("button");
+stopSpeakingButton.textContent = "⏹ Stop Speaking";
+
+const voiceButtons = [
+  speakButton,
+  pauseButton,
+  resumeButton,
+  stopSpeakingButton
+];
+
+voiceButtons.forEach(button => {
+  button.style.cssText =
+    "padding:10px;margin:5px;background:#173d63;color:#71caff;border:1px solid #38516f;border-radius:10px;cursor:pointer;";
+  messages.appendChild(button);
+});
+
+speakButton.onclick = function() {
+  window.speechSynthesis.cancel();
+
+  const speech = new SpeechSynthesisUtterance(answer);
+  speech.lang = "en-IN";
+  speech.rate = 1;
+
+  window.speechSynthesis.speak(speech);
+};
+
+pauseButton.onclick = function() {
+  window.speechSynthesis.pause();
+};
+
+resumeButton.onclick = function() {
+  window.speechSynthesis.resume();
+};
+
+stopSpeakingButton.onclick = function() {
+  window.speechSynthesis.cancel();
+};
+
+
+
+regenerateButton.onclick = function() {
+  document.getElementById("userMessage").value = lastQuestion;
+  sendMessage();
+};
+
+messages.scrollTop = messages.scrollHeight;
+  }
+}, 50);
+  
+  
+
+  currentChat.messages.push({
+    role: "assistant",
+    content: answer
+  });
+
+  saveCurrentChat();
+  messages.scrollTop = messages.scrollHeight;
+}
+
+// Show saved conversations
+function showHistory() {
+  const panel = document.getElementById("historyPanel");
+
+  if (panel.style.display 
